@@ -1,0 +1,67 @@
+export const profile = {
+  name: 'Ayush Raj',
+  title: 'Full Stack Developer | Software Developer',
+  email: 'ayushr841417@gmail.com',
+  phone: '+91 6204888284',
+  location: 'India',
+  github: 'https://github.com/Ayush321Raj',
+  linkedin: 'https://www.linkedin.com/in/ayush-raj-a90619258/',
+  leetcode: 'https://leetcode.com/u/ayushraj6204/',
+  messmate: 'https://mess-mate-two-iota.vercel.app/',
+  messmateGithub: 'https://github.com/Ayush321Raj/MessMate',
+}
+
+export const skills = [
+  { title: 'Languages', items: ['Java', 'JavaScript', 'Python', 'C', 'C++', 'SQL'] },
+  { title: 'Frontend', items: ['HTML5', 'CSS3', 'React.js', 'JavaScript'] },
+  { title: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs', 'Flask', 'FastAPI'] },
+  { title: 'Data & AI', items: ['Pandas', 'Machine Learning', 'Random Forest', 'RAG', 'FAISS', 'IBM watsonx.ai'] },
+  { title: 'Databases', items: ['MongoDB', 'MySQL'] },
+  { title: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Docker'] },
+]
+
+export const projects = [
+  {
+    id: 'foodloop',
+    number: '01',
+    title: 'FoodLoop',
+    subtitle: 'AI-Powered Food Waste Management',
+    category: 'Full Stack · AI · Sustainability',
+    description: 'An intelligent platform that helps institutional kitchens understand waste patterns and make better preparation decisions.',
+    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Python', 'FastAPI', 'Random Forest'],
+    problem: 'Institutional kitchens often lack clear, timely insight into food waste patterns, while excess food remains an operational and environmental concern.',
+    solution: 'FoodLoop combines waste monitoring, historical analysis and machine learning to turn operational data into practical preparation insights.',
+    contribution: 'Designed and developed the application across data analysis, backend APIs, ML integration and full-stack product experiences.',
+    features: ['Waste monitoring and analytics', 'Historical waste analysis', 'ML-based waste prediction', 'AI-powered assistance', 'Interactive dashboards'],
+    achievement: 'Selected among the Top 20 projects in India and advanced to Young Innovators in Residence 2026.',
+  },
+  {
+    id: 'messmate',
+    number: '02',
+    title: 'MessMate',
+    subtitle: 'Smart Mess Management System',
+    category: 'MERN · Real-Time · AI',
+    description: 'A digital operations platform for mess management with real-time updates, role-based workflows and predictive insights.',
+    stack: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Socket.io', 'Python', 'FastAPI'],
+    problem: 'Mess operations can become inefficient when meal information, inventory, billing and communication are handled through disconnected processes.',
+    solution: 'MessMate centralizes operational workflows with authenticated roles, real-time communication, dashboards and forecasting support.',
+    contribution: 'Built full-stack features spanning authentication, management workflows, real-time updates and application presentation.',
+    features: ['Role-based authentication', 'Meal and meal-pass management', 'Inventory and billing', 'Waste analytics', 'AI forecasting', 'Socket.io communication'],
+    live: 'https://mess-mate-two-iota.vercel.app/',
+    github: 'https://github.com/Ayush321Raj/MessMate',
+  },
+  {
+    id: 'admission-agent',
+    number: '03',
+    title: 'College Admission Agent',
+    subtitle: 'AI-Based Admission Assistance',
+    category: 'Artificial Intelligence · Conversational AI',
+    description: 'An AI-based admission assistance concept designed to help users explore college admission information through guided conversation.',
+    stack: ['Project source under review'],
+    problem: 'Prospective students can struggle to navigate scattered admission information and identify relevant next steps.',
+    solution: 'An assistive conversational experience for presenting admission-related information. Detailed implementation details will be added after source and README verification.',
+    contribution: 'Project documentation and verified capabilities are intentionally pending source-code inspection.',
+    features: ['Detailed features pending source verification', 'Project screenshot placeholder'],
+  },
+]
+
